@@ -1,0 +1,1 @@
+Bei der Entwicklung von _Berliner Schulen_ folgen wir im groben Maß dem bekannten _git-flow_.
