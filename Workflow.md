@@ -17,6 +17,10 @@ Bei der Entwicklung von _Berliner Schulen_ folgen wir im groben Maß dem bekannt
 7. Inhalt von `dist/` in diesen neuen Branch kopieren und geänderte Dateien committen (aufpassen, dass nicht aus Versehen Dateien gelöscht werden.)
 8. Bier :beer: auf machen und die neue Version feiern.
 
-### Forks
+### gh-pages
 
-### gh-page
+Der branche `gh-pages` ist ein komplett entkoppelter Branch (aka _orphan branch_). In diesen Branch befinden sich immer die letzt stabile Version als statische Dateien (erzeugt durch `grunt build`). Der Inhalt des Branches ist direkt über https://ini20.github.io/berliner-schulen erreichbar.
+
+#### CNAME
+
+Im Branch befindet sich eine Datei namens [`CNAME`](https://github.com/ini20/berliner-schulen/blob/gh-pages/CNAME) die erlaubt es uns die URL auf http://berlinerschulen.ini20.de zu ändern. Diese Datei darf _NICHT_ gelöscht werden. Der DNS Eintrag für die Subdomain ist von einem Techniker der ini20 eingerichtet worden, der auch die Domain verwaltet für den Blog.
