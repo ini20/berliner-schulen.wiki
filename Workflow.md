@@ -2,7 +2,11 @@ Bei der Entwicklung von _Berliner Schulen_ folgen wir im groben Maß dem bekannt
 
 ### Feature Entwicklung
 
+Jedes Feature sollte immer einem Issue zugeordnet sein. Das erleichtert die Übersichtlichkeit im Repo. Wenn ein neues Feature entwickelt werden soll wird vom `develop` branch ein neuer branch mit folgendem Namensschema erstellt: `feature/#{Issue Number}-{Keyword`}`. Mit `{Issue Number}` ist die Nummer des Issues gemeint, die dem Feature zugrunde liegt und mit `{Keyword`}` ist ein oder zwei Keywords gemeint, damit man den Branch schnell identifizieren und zuordnen kann ohne das Issue zu suchen.
+
 ### Bug Fixes
+
+Wie bei Features sind auch Bugs immer einen Issue zugeordnet. Der einzige unterschied liegt beim benennen des Branches: `bug/#{Issue Number}-{Keywords}`.
 
 ### Neue Version (Release)
 
